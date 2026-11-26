@@ -57,7 +57,7 @@ Không đoán cho xong. Ghi lại frame, vị trí đại khái và loại nghi 
 
 ## 5. Khác biệt giữa lab hôm nay và guideline đầy đủ
 
-Guideline 3D Cuboid viết cho bài gán nhãn chính thức theo track. Hôm nay bạn làm quen công cụ, nên:
+Guideline 3D Cuboid viết cho bài gán nhãn chính thức theo tr ack. Hôm nay bạn làm quen công cụ, nên:
 
 | Guideline đầy đủ | Lab Ngày 13 |
 |---|---|
