@@ -5,10 +5,10 @@
 - **Task:** `D13-2A202603318`
 - **Lớp:** 2B
 - **10 frame được giao:** `s01f01`, `s01f58`, `s02f09`, `s02f35`, `s03f09`, `s03f32`, `s04f03`, `s04f27`, `s05f01`, `s05f31`.
-- **Hệ điều hành:** Windows
+- **Hệ điều hành:** Windows 11
 - **Trình duyệt:** Google Chrome
-- **Phiên bản CVAT:** 2.84
-- **MSSV người ngồi cạnh:** TODO
+- **Phiên bản CVAT:** CVAT 2.84
+- **MSSV người ngồi cạnh:** không có ai ngồi cạnh
 
 ### Kết luận
 
